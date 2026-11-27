@@ -28,3 +28,5 @@ for o, a in opts:
         assert False, "Unhandled Option"
 
 search = re.compile(args[0], re.IGNORECASE)
+for url in string.split(os.environ.get('RSS_FEED')):
+    feed = urllib.urlopen(url)
