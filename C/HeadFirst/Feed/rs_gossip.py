@@ -26,3 +26,5 @@ for o, a in opts:
         sys.exit()
     else:
         assert False, "Unhandled Option"
+
+search = re.compile(args[0], re.IGNORECASE)
