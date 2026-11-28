@@ -32,5 +32,15 @@ for url in string.split(os.environ.get('RSS_FEED')):
     feed = urllib.urlopen(url)
     try:
         dom = minidom.parse(feed)
+        forecasts = []
+        for node in dom.getElementsByTagName('title'):
+            txt = node.firstChild.wholeText
+            if search.search(txt):
+                txt = unicodedata.normalize('NKFD', txt).encode('ascii', 'ignore')
+                print(txt)
+                if include_urls:
+                    par = node.parentNode
+                    link = par.getElementsByTagName('link')[0].firstChild.wholeText
+                    print("\t%s" % link)
     except:
         sys.exit(1)
