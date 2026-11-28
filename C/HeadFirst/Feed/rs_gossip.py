@@ -30,3 +30,7 @@ for o, a in opts:
 search = re.compile(args[0], re.IGNORECASE)
 for url in string.split(os.environ.get('RSS_FEED')):
     feed = urllib.urlopen(url)
+    try:
+        dom = minidom.parse(feed)
+    except:
+        sys.exit(1)
