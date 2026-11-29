@@ -4,7 +4,9 @@
 #include <unistd.h>
 #include <errno.h>
 
-int main()
+int main(int argc, char* argv[])
 {
+    char *phrase = argv[1];
+
     return 0;
 }
