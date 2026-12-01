@@ -3,6 +3,7 @@
 #include <string.h>
 #include <unistd.h>
 #include <errno.h>
+#include <sys/wait.h>
 
 void error(char *msg);
 
@@ -28,6 +29,8 @@ int main(int argc, char* argv[])
         if (execle("usr/bin/python3", "usr/bin/python3", "rsgossip.py", phrase, NULL, vars) == -1) 
             error("\nCan't run script!");
     }
+
+    int pid_status;
 
     return 0;
 }
