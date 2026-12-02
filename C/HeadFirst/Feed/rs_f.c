@@ -7,6 +7,9 @@
 int main(int argc, char* argv[])
 {
     char *phrase = argv[1];
+    char *vars[] = {"https://feeds.bbci.co.uk/sport/football/rss.xml", NULL};
+
+    FILE *f = fopen("stories.txt", "w");
 
     return 0;
 }
