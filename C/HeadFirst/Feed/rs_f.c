@@ -15,6 +15,17 @@ int main(int argc, char* argv[])
 
     if (!f)
         error("\nCan't open! - stories.txt");
+    
+    pid_t pid = fork();
+
+    if (pid == -1)
+        error("\nCan't fork process!");
 
     return 0;
+}
+
+void error(char *msg)
+{
+    fprintf(stderr, "%s: %s\n", msg, strerror(errno));
+    exit(1);
 }
