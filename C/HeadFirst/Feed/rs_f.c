@@ -21,6 +21,11 @@ int main(int argc, char* argv[])
     if (pid == -1)
         error("\nCan't fork process!");
 
+    if (!pid) {
+        if (dup2(fileno(f), 1) == -1)
+            error("\nCan't redirect Standard Input(I)....");
+    }
+
     return 0;
 }
 
