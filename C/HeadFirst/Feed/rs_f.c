@@ -24,6 +24,9 @@ int main(int argc, char* argv[])
     if (!pid) {
         if (dup2(fileno(f), 1) == -1)
             error("\nCan't redirect Standard Input(I)....");
+        
+        if (execle("usr/bin/python3", "usr/bin/python3", "rsgossip.py", phrase, NULL, vars) == -1) 
+            error("\nCan't run script!");
     }
 
     return 0;
