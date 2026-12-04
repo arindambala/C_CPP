@@ -3,7 +3,7 @@
 #include <string.h>
 #include <unistd.h>
 #include <errno.h>
-#include <sys/wait.h>
+// #include <sys/wait.h>
 
 void error(char *msg);
 
@@ -34,6 +34,8 @@ int main(int argc, char* argv[])
 
     if (waitpid(pid, &pid_status, 0) == -1) 
         error("\nError waiting for the child process!");
+
+    if (WEXITSTATUS(pid_status));
 
     return 0;
 }
