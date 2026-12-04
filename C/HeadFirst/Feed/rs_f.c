@@ -35,7 +35,8 @@ int main(int argc, char* argv[])
     if (waitpid(pid, &pid_status, 0) == -1) 
         error("\nError waiting for the child process!");
 
-    if (WEXITSTATUS(pid_status));
+    if (WEXITSTATUS(pid_status))
+        puts("Error status - Non-zero");
 
     return 0;
 }
