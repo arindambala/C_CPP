@@ -14,4 +14,7 @@ void open_url(char *url)
 
     sprintf(launch, "cmd /c start %s", url);
     system(launch);
+
+    sprintf(launch, "x-www-browser '%s' &", url);
+    system(launch);
 }
