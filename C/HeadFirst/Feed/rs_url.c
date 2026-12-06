@@ -15,6 +15,11 @@ int main(int argc, char *argv[])
 
     if (pipe(fd) == -1)
         error("\nCan't create the pipe!");
+    
+    pid_t pid = fork();
+
+    if (pid == -1)
+        error("\nCan't fork process!");
 
     return 0;
 }
