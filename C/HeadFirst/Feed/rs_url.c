@@ -20,6 +20,14 @@ int main(int argc, char *argv[])
 
     if (pid == -1)
         error("\nCan't fork process!");
+    
+    if (!pid) {
+        dup2(fd[1], 1);
+        close(fd[0]);
+        
+        if (execle("usr/bin/python3", "usr/bin/python3", "./rs_gossip.py", "-u", phrase, NULL, vars) == -1) 
+            error("\nCan't run script!");
+    }
 
     return 0;
 }
