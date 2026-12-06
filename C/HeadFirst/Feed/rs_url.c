@@ -13,6 +13,9 @@ int main(int argc, char *argv[])
     char *vars[] = {"https://feeds.bbci.co.uk/sport/football/rss.xml", NULL};
     int fd[2];
 
+    if (pipe(fd) == -1)
+        error("\nCan't create the pipe!");
+
     return 0;
 }
 
