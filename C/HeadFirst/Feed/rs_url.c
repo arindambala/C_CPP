@@ -5,6 +5,7 @@
 #include <errno.h>
 
 void open_url(char *url);
+void error(char *msg);
 
 int main(int argc, char *argv[])
 {
@@ -27,4 +28,10 @@ void open_url(char *url)
 
     sprintf(launch, "open '%s'", url);
     system(launch);
+}
+
+void error(char *msg)
+{
+    fprintf(stderr, "%s: %s\n", msg, strerror(errno));
+    exit(1);
 }
