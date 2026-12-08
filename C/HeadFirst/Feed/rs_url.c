@@ -29,6 +29,9 @@ int main(int argc, char *argv[])
             error("\nCan't run script!");
     }
 
+    dup2(fd[0], 0);
+    close(fd[1]);
+
     return 0;
 }
 
