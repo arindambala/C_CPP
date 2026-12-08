@@ -33,6 +33,11 @@ int main(int argc, char *argv[])
     close(fd[1]);
 
     char line[255];
+    while (fgets(line, 255, stdin))
+    {
+        if (line[0] == '\t')
+            open_url(line + 1);
+    }
 
     return 0;
 }
