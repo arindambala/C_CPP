@@ -32,6 +32,8 @@ int main(int argc, char *argv[])
     dup2(fd[0], 0);
     close(fd[1]);
 
+    char line[255];
+
     return 0;
 }
 
