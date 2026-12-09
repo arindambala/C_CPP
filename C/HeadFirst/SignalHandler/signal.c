@@ -7,6 +7,7 @@ int catch_signal(int sig, void (*handler)(int));
 
 int main()
 {
+    // if (catch_signal(SIGINT, handle_interrupt) == -1) {}
     return 0;
 }
 
