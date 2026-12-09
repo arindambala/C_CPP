@@ -9,3 +9,10 @@ int main()
 {
     return 0;
 }
+
+void diediedie(int sig)
+{
+    printf("\n");
+    puts("Goodbye cruel world....!!!\n");
+    exit(1);
+}
