@@ -10,6 +10,7 @@ int main()
     if (catch_signal(SIGINT, handle_interrupt) == -1) 
     {
         fprintf(stderr, "\nCan't map the handler.");
+        exit(2);
     }
     return 0;
 }
