@@ -12,6 +12,10 @@ int main()
         fprintf(stderr, "\nCan't map the handler.");
         exit(2);
     }
+
+    char name[30];
+    printf("\nEnter the name - ");
+
     return 0;
 }
 
