@@ -16,6 +16,8 @@ int main()
     char name[30];
     printf("\nEnter the name - ");
 
+    fgets(name, 30, stdin);
+
     return 0;
 }
 
