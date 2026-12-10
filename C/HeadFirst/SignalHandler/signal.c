@@ -7,16 +7,17 @@ int catch_signal(int sig, void (*handler)(int));
 
 int main()
 {
-    if (catch_signal(SIGINT, handle_interrupt) == -1) 
-    {
-        fprintf(stderr, "\nCan't map the handler.");
-        exit(2);
-    }
+    // if (catch_signal(SIGINT, handle_interrupt) == -1) 
+    // {
+    //     fprintf(stderr, "\nCan't map the handler.");
+    //     exit(2);
+    // }
 
     char name[30];
     printf("\nEnter the name - ");
 
     fgets(name, 30, stdin);
+    printf("\n Hello %s!\n", name);
 
     return 0;
 }
