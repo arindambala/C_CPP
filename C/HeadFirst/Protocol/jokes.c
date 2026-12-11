@@ -20,5 +20,14 @@ int main(int argc, char *argv[])
     name.sin_addr.s_addr = htonl(INADDR_ANY);
     bind(listener_d, (struct sockaddr *) &name, sizeof(name));
 
+    listen(listener_d, 10);
+    puts("Waiting for connection....");
+
+    while (1)
+    {
+        struct sockaddr_storage client_addr;
+        unsigned int address_size = sizeof(client_addr);
+    }
+
     return 0;
 }
