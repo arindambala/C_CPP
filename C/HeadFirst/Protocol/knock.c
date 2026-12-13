@@ -9,5 +9,12 @@
 
 int main(int argc, char *argv[])
 {
+    int listener_d;
+
+    void handle_shutdown(int sig) 
+    {
+        exit(0);
+    }
+
     return 0;
 }
