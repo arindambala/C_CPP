@@ -9,16 +9,19 @@
 
 int main(int argc, char *argv[])
 {
-    int listener_d;
+    // int listener_d;
 
-    void handle_shutdown(int sig) 
-    {
-        if (listener_d)
-            close(listener_d);
+    // void handle_shutdown(int sig) 
+    // {
+    //     if (listener_d)
+    //         close(listener_d);
         
-        fprintf(stderr, "Bye!\n");
-        exit(0);
-    }
+    //     fprintf(stderr, "Bye!\n");
+    //     exit(0);
+    // }
+
+    // if (catch_signal(SIGINT, handle_shutdown) == -1)
+    //     error("Can't set the Interrupt Handler!");
 
     return 0;
 }
