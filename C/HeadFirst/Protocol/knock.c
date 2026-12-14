@@ -13,6 +13,10 @@ int main(int argc, char *argv[])
 
     void handle_shutdown(int sig) 
     {
+        if (listener_d)
+            close(listener_d);
+        
+        fprintf(stderr, "Bye!\n");
         exit(0);
     }
 
