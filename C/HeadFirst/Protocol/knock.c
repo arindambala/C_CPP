@@ -9,7 +9,7 @@
 
 int main(int argc, char *argv[])
 {
-    // int listener_d;
+    int listener_d;
 
     // void handle_shutdown(int sig) 
     // {
@@ -22,6 +22,9 @@ int main(int argc, char *argv[])
 
     // if (catch_signal(SIGINT, handle_shutdown) == -1)
     //     error("Can't set the Interrupt Handler!");
+
+    listener_d = open_listener_socket();
+    bind_to_port(listener_d, 30000);
 
     return 0;
 }
