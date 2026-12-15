@@ -29,8 +29,11 @@ int main(int argc, char *argv[])
     if (listen(listener_d, 10) == -1)
         error("Can't listen!");
     
-    struct sockaddr_storage client_addr;
-    unsigned int address_size = sizeof(client_addr);
+    // struct sockaddr_storage client_addr;
+    // unsigned int address_size = sizeof(client_addr);
+    puts("Waiting for connection....");
+
+    char buff[255];
 
     return 0;
 }
