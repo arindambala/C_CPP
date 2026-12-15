@@ -45,6 +45,9 @@ int main(int argc, char *argv[])
         if (say(connect_d, "Internet Knock-Knock Protocol Server \r \nVersion 1.0\r \nKnock! Knock!\r \n> ") != -1)
         {
             read_in(connect_d, buf, sizeof(buf));
+
+            if (strncasecmp("Who's there?", buf, 12));
+                say(connect_d, "You should say 'Who's there?'!");
         }
     }
 
