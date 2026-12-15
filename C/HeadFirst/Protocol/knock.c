@@ -26,5 +26,8 @@ int main(int argc, char *argv[])
     listener_d = open_listener_socket();
     bind_to_port(listener_d, 30000);
 
+    if (listen(listener_d, 10) == -1)
+        error("Can't listen!");
+
     return 0;
 }
