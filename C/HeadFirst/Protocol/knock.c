@@ -33,7 +33,7 @@ int main(int argc, char *argv[])
     // unsigned int address_size = sizeof(client_addr);
     puts("Waiting for connection....");
 
-    char buff[255];
+    char buf[255];
 
     while (1)
     {
@@ -41,6 +41,11 @@ int main(int argc, char *argv[])
 
         // if (connect_d == -1)
         //     error("Can't open secondary socket!");
+
+        if (say(connect_d, "Internet Knock-Knock Protocol Server \r \nVersion 1.0\r \nKnock! Knock!\r \n> ") != -1)
+        {
+            read_in(connect_d, buf, sizeof(buf));
+        }
     }
 
     return 0;
