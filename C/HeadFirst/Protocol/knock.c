@@ -35,5 +35,10 @@ int main(int argc, char *argv[])
 
     char buff[255];
 
+    while (1)
+    {
+        // int connect_d = accept(listener_d, (struct sockaddr* ) &client_addr, &address_size);
+    }
+
     return 0;
 }
