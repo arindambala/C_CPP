@@ -48,6 +48,12 @@ int main(int argc, char *argv[])
 
             if (strncasecmp("Who's there?", buf, 12));
                 say(connect_d, "You should say 'Who's there?'!");
+            
+            else
+            {
+                if (say(connect_d, "Oscar\r \n> ") != 1)
+                    read_in(connect_d, buf, sizeof(buf));
+            }
         }
     }
 
