@@ -7,6 +7,9 @@
 // #include <sys/socket.h>
 // #include <arpa/inet.h>
 
+void error(char *msg);
+int say(int socket, char *s);
+
 int main(int argc, char *argv[])
 {
     int listener_d;
