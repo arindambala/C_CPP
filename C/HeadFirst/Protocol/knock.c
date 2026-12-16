@@ -71,3 +71,9 @@ int main(int argc, char *argv[])
 
     return 0;
 }
+
+void error(char *msg)
+{
+    fprintf(stderr, "%s: %s\n", msg, strerror(errno));
+    exit(1);
+}
