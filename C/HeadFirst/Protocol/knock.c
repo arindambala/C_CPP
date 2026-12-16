@@ -53,6 +53,9 @@ int main(int argc, char *argv[])
             {
                 if (say(connect_d, "Oscar\r \n> ") != 1)
                     read_in(connect_d, buf, sizeof(buf));
+                
+                if (strncasecmp("Oscar who?", buf, 10))
+                    say(connect_d, "You should say 'Oscar who?'!\r \n");
             }
         }
     }
