@@ -56,6 +56,8 @@ int main(int argc, char *argv[])
                 
                 if (strncasecmp("Oscar who?", buf, 10))
                     say(connect_d, "You should say 'Oscar who?'!\r \n");
+                else
+                    say(connect_d, "Oscar silly question, you get a silly answer!\r \n");
             }
         }
     }
