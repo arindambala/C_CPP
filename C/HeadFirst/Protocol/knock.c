@@ -110,3 +110,11 @@ int say(int socket, char *s)
         fprintf(stderr, "%s: %s\n", "Error talking to the client", strerror(errno));
     return result;
 }
+
+void bind_to_port(int socket, int port)
+{
+    // struct sockaddr_in name;
+    // name.sin_family = PF_INET;
+    // name.sin_port = (in_port_t)htons(30000);
+    // name.sin_addr.s_addr = htonl(INADDR_ANY);
+}
