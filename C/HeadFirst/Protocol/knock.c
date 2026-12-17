@@ -74,6 +74,14 @@ int main(int argc, char *argv[])
     return 0;
 }
 
+int read_in(int socket, char *buf, int len)
+{
+    char *s = buf;
+    int slen = len;
+
+    int c = recv(socket, s, slen, 0);
+}
+
 void error(char *msg)
 {
     fprintf(stderr, "%s: %s\n", msg, strerror(errno));
