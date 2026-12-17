@@ -7,8 +7,10 @@
 // #include <sys/socket.h>
 // #include <arpa/inet.h>
 
+int read_in(int socket, char *buf, int len);
 void error(char *msg);
 int say(int socket, char *s);
+void bind_to_port(int socket, int port);
 
 int main(int argc, char *argv[])
 {
