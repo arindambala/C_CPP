@@ -80,6 +80,12 @@ int read_in(int socket, char *buf, int len)
     int slen = len;
 
     int c = recv(socket, s, slen, 0);
+
+    while ((c > 0) && (s[c - 1] != '\n'))
+    {
+        s += c; slen -= c;
+        c = rcev(socket, s, slen, 0);
+    }
 }
 
 void error(char *msg)
