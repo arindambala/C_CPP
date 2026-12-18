@@ -7,10 +7,12 @@
 // #include <sys/socket.h>
 // #include <arpa/inet.h>
 
+int open_listener_socket(void);
 int read_in(int socket, char *buf, int len);
 void error(char *msg);
 int say(int socket, char *s);
 void bind_to_port(int socket, int port);
+int catch_signal(int sig, void (*handler)(int));
 
 int main(int argc, char *argv[])
 {
