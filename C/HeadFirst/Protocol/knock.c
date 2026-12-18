@@ -42,8 +42,8 @@ int main(int argc, char *argv[])
 
     char buf[255];
 
-    while (1)
-    {
+    // while (1)
+    // {
         // int connect_d = accept(listener_d, (struct sockaddr* ) &client_addr, &address_size);
 
         // if (connect_d == -1)
@@ -71,9 +71,18 @@ int main(int argc, char *argv[])
         // }
 
         // close(connect_d);
-    }
+    // }
 
     return 0;
+}
+
+int open_listener_socket(void)
+{
+    // int s = socket(PF_INET, SOCK_STREAM, 0);
+
+    // if (s == -1)
+    //     error("CAn't open socket!");
+    // return s;
 }
 
 int read_in(int socket, char *buf, int len)
