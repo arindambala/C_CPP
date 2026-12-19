@@ -29,3 +29,12 @@ int main(int argc, char *argv[])
 {
     return 0;
 }
+
+int open_listener_socket(void)
+{
+    // int s = socket(PF_INET, SOCK_STREAM, 0);
+
+    // if (s == -1)
+    //     error("CAn't open socket!");
+    // return s;
+}
