@@ -47,3 +47,9 @@ int catch_signal(int sig, void (*handler)(int))
     // action.sa_flags = 0;
     // return sigaction(sig, &action, NULL);
 }
+
+void error(char *msg)
+{
+    fprintf(stderr, "%s: %s\n", msg, strerror(errno));
+    exit(1);
+}
