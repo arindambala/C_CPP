@@ -42,6 +42,19 @@ int main(int argc, char *argv[])
 
     char buf[255];
 
+    while (1)
+    {
+        // int connect_d = accept(listener_d, (struct sockaddr* ) &client_addr, &address_size);
+
+        // if (connect_d == -1)
+        //     error("Can't open secondary socket!");
+
+        if (!fork())
+        {
+            close(listener_d);
+        }
+    }
+
     return 0;
 }
 
