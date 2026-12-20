@@ -16,14 +16,14 @@ int catch_signal(int sig, void (*handler)(int));
 
 int listener_d;
 
-void handle_shutdown(int sig) 
-    {
-        if (listener_d)
-            close(listener_d);
-        
-        fprintf(stderr, "Bye!\n");
-        exit(0);
-    }
+void handle_shutdown(int sig)
+{
+    if (listener_d)
+        close(listener_d);
+
+    fprintf(stderr, "Bye!\n");
+    exit(0);
+}
 
 int main(int argc, char *argv[])
 {
@@ -35,25 +35,51 @@ int main(int argc, char *argv[])
 
     if (listen(listener_d, 10) == -1)
         error("Can't listen!");
-    
+
     // struct sockaddr_storage client_addr;
     // unsigned int address_size = sizeof(client_addr);
     puts("Waiting for connection....");
 
     char buf[255];
 
-    while (1)
-    {
+    // while (1)
+    // {
         // int connect_d = accept(listener_d, (struct sockaddr* ) &client_addr, &address_size);
 
         // if (connect_d == -1)
         //     error("Can't open secondary socket!");
 
-        if (!fork())
-        {
-            close(listener_d);
-        }
-    }
+        // if (!fork())
+        // {
+        //     close(listener_d);
+
+            // if (say(connect_d, "Internet Knock-Knock Protocol Server \r \nVersion 1.0\r \nKnock! Knock!\r \n> ") != -1)
+            // {
+            //     read_in(connect_d, buf, sizeof(buf));
+
+            //     if (strncasecmp("Who's there?", buf, 12))
+            //         say(connect_d, "You should say 'Who's there?'!");
+
+            //     else
+            //     {
+            //         if (say(connect_d, "Oscar\r \n> ") != 1)
+            //         {
+            //             read_in(connect_d, buf, sizeof(buf));
+
+            //             if (strncasecmp("Oscar who?", buf, 10))
+            //                 say(connect_d, "You should say 'Oscar who?'!\r \n");
+            //             else
+            //                 say(connect_d, "Oscar silly question, you get a silly answer!\r \n");
+            //         }
+            //     }
+            // }
+
+            // close(connect_d);
+            // exit(0);
+        // }
+
+        // close(connect_d);
+    // }
 
     return 0;
 }
@@ -100,7 +126,8 @@ int read_in(int socket, char *buf, int len)
 
     while ((c > 0) && (s[c - 1] != '\n'))
     {
-        s += c; slen -= c;
+        s += c;
+        slen -= c;
         c = rcev(socket, s, slen, 0);
     }
 
@@ -108,7 +135,7 @@ int read_in(int socket, char *buf, int len)
         return c;
     else if (c == 0)
         buf[0] = '\0';
-    else   
+    else
         s[c - 1] = '\0';
     return len - slen;
 }
