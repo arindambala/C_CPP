@@ -27,6 +27,21 @@ void handle_shutdown(int sig)
 
 int main(int argc, char *argv[])
 {
+    // if (catch_signal(SIGINT, handle_shutdown) == -1)
+    //     error("Can't set the Interrupt Handler!");
+
+    listener_d = open_listener_socket();
+    bind_to_port(listener_d, 30000);
+
+    if (listen(listener_d, 10) == -1)
+        error("Can't listen!");
+    
+    // struct sockaddr_storage client_addr;
+    // unsigned int address_size = sizeof(client_addr);
+    puts("Waiting for connection....");
+
+    char buf[255];
+
     return 0;
 }
 
