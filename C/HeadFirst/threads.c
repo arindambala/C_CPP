@@ -5,6 +5,9 @@
 #include <errno.h>
 // #include <pthread.h>
 
+void* does_not(void *a);
+void* does_too(void *a);
+
 void error( char *msg)
 {
     fprintf(stderr, "%s: %s\n", msg, strerror(errno));
