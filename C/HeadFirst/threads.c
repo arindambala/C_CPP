@@ -5,6 +5,12 @@
 #include <errno.h>
 // #include <pthread.h>
 
+void error( char *msg)
+{
+    fprintf(stderr, "%s: %s\n", msg, strerror(errno));
+    exit(1);
+}
+
 int main()
 {
     return 0;
