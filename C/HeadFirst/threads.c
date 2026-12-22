@@ -16,13 +16,15 @@ void error( char *msg)
 
 int main()
 {
-    pthread_t t0;
-    pthread_t t1;
+    // pthread_t t0;
+    // pthread_t t1;
 
-    if (pthread_create(&t0, NULL, does_not,NULL) == -1)
-        error("Can't create thread t0");
-    if (pthread_create(&t1, NULL, does_too,NULL) == -1)
-        error("Can't create thread t1");
+    // if (pthread_create(&t0, NULL, does_not,NULL) == -1)
+    //     error("Can't create thread t0");
+    // if (pthread_create(&t1, NULL, does_too,NULL) == -1)
+    //     error("Can't create thread t1");
+    
+    void *result;
 
     return 0;
 }
