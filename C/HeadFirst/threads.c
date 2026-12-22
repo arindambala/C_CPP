@@ -24,7 +24,12 @@ int main()
     // if (pthread_create(&t1, NULL, does_too,NULL) == -1)
     //     error("Can't create thread t1");
     
-    void *result;
+    // void *result;
+
+    // if (pthread_join(t0, &result) == -1)
+    //     error("Can't join thread t0");
+    // if (pthread_join(t1, &result) == -1)
+    //     error("Can't join thread t1");
 
     return 0;
 }
