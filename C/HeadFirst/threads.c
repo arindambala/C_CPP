@@ -16,6 +16,9 @@ void error( char *msg)
 
 int main()
 {
+    pthread_t t0;
+    pthread_t t1;
+
     return 0;
 }
 
