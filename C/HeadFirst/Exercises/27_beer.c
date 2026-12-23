@@ -19,5 +19,7 @@ int main()
     // pthread_t threads = 20;
     int i;
 
+    printf("\n%i bottles of beer on the wall....\n%i bottles of beer\n", beers, beers);
+
     return 0;
 }
