@@ -7,6 +7,11 @@ int beers = 2000000;
 void* drink_lots(void *a)
 {
     int i;
+    for (i = 0; i < 100000; i++)
+    {
+        beers = beers - 1;
+    }
+    return NULL;
 }
 
 int main()
