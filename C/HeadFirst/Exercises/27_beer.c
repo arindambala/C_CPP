@@ -16,5 +16,8 @@ void* drink_lots(void *a)
 
 int main()
 {
+    // pthread_t threads = 20;
+    int i;
+
     return 0;
 }
