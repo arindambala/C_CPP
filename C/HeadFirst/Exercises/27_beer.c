@@ -29,8 +29,10 @@ int main()
 
     for (i = 0; i < 20; i++)
     {
-        pthread_join();
+        pthread_join(/* threads[t], */ &result);
     }
+
+    printf("\nThere are now %i bottles of beer on the wall\n", beers);
 
     return 0;
 }
