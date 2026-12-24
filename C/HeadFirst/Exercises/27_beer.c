@@ -18,6 +18,7 @@ int main()
 {
     // pthread_t threads = 20;
     int i;
+    void *result;
 
     for (i = 0; i < 20; i++)
     {
