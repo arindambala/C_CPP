@@ -2,6 +2,14 @@
 #include <stdlib.h>
 // #include <pthread.h>
 
+void* do_stuff(void *param)
+{
+    long thread_no = (long)param;
+    printf("Thread number - %ld\n", thread_no);
+
+    return (void*)(thread_no + 1);
+}
+
 int main()
 {
     return 0;
