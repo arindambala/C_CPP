@@ -12,5 +12,8 @@ void* do_stuff(void *param)
 
 int main()
 {
+    // pthread_t threads[20];
+    long t;
+
     return 0;
 }
