@@ -15,5 +15,10 @@ int main()
     // pthread_t threads[20];
     long t;
 
+    for (t = 0; t < 3; t++)
+    {
+        pthread_create(/* &threads[t], */ NULL, do_stuff, (void*)t);
+    }
+
     return 0;
 }
