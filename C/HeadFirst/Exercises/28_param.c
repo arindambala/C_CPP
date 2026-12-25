@@ -14,10 +14,17 @@ int main()
 {
     // pthread_t threads[20];
     long t;
+    void* result;
 
     for (t = 0; t < 3; t++)
     {
         pthread_create(/* &threads[t], */ NULL, do_stuff, (void*)t);
+    }
+
+    for (t = 0; t < 3; t++)
+    {
+        pthread_join(/* threads[t], */ &result);
+        printf("Thread %ld returned %ld\n", t, (long)result);
     }
 
     return 0;
