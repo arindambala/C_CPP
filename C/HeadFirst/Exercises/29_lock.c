@@ -9,6 +9,7 @@ int beers = 2000000;
 void* drink_lots(void *a)
 {
     int i;
+    // pthread_mutex_lock(&beers_lock);
 }
 
 int main()
