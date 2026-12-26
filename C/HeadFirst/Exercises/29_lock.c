@@ -5,6 +5,12 @@
 
 int beers = 2000000;
 
+// pthread_mutex_t beers_lock = PTHREAD_MUTEX_INITIALIZER;
+void* drink_lots(void *a)
+{
+    int i;
+}
+
 int main()
 {
     return 0;
