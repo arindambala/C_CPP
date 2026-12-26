@@ -2,7 +2,7 @@
 #include <stdlib.h>
 // #include <pthread.h>
 
-void* do_stuff(void *param)
+void* do_stuff(void *param) // A thread function can accept a single void pointer parameter
 {
     long thread_no = (long)param;
     printf("Thread number - %ld\n", thread_no);
