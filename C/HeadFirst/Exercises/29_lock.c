@@ -34,5 +34,12 @@ int main()
         // pthread_create(&threads[t], NULL, drink_lots, NULL);
     }
 
+    for (t = 0; t < 20; t++)
+    {
+        pthread_join(/* threads[t], */ &result);
+    }
+
+    printf("\nThere are now %i bottles of beer on the wall\n", beers);
+
     return 0;
 }
