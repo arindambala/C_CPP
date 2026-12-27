@@ -24,5 +24,12 @@ int main()
     long t;
     void* result;
 
+    printf("\n%i bottles of beer on the wall....\n%i bottles of beer\n", beers, beers);
+
+    for (t = 0; t < 20; t++)
+    {
+        // pthread_create(&threads[t], NULL, drink_lots, NULL);
+    }
+
     return 0;
 }
