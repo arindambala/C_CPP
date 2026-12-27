@@ -10,6 +10,12 @@ void* drink_lots(void *a)
 {
     int i;
     // pthread_mutex_lock(&beers_lock);
+
+    for (i = 0; i < 100000; i++)
+    {
+        beers = beers - 1;
+    }
+    // pthread_mutex_unlock(&beers_lock);
 }
 
 int main()
