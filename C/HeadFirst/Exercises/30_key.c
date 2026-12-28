@@ -5,6 +5,11 @@
 
 int beers = 2000000;
 
+void* drinks_lots(void *a)
+{
+    int i;
+}
+
 int main()
 {
     // pthread_t threads[20];
