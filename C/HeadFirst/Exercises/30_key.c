@@ -2,7 +2,19 @@
 #include <stdlib.h>
 #include <string.h>
 
+int beers = 2000000;
+
 int main()
 {
+    // pthread_t threads[20];
+    long i;
+
+    printf("\n%i bottles of beer on the wall....\n%i bottles of beer\n", beers, beers);
+
+    for (i = 0; i < 20; i++)
+    {
+        // pthread_create(&threads[t], NULL, drink_lots, NULL);
+    }
+
     return 0;
 }
