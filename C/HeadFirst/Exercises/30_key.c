@@ -11,7 +11,8 @@ void* drinks_lots(void *a)
 
     for (i = 0; i < 100000; i++)
     {
-        
+        // pthread_mutex_lock(&beers_lock);
+        // pthread_mutex_unlock(&beers_lock);
     }
 }
 
