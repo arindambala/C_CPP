@@ -17,6 +17,8 @@ void* drinks_lots(void *a)
         // pthread_mutex_unlock(&beers_lock);
     }
     printf("beers = %i\n", beers);
+
+    return NULL;
 }
 
 int main()
