@@ -8,6 +8,11 @@ int beers = 2000000;
 void* drinks_lots(void *a)
 {
     int i;
+
+    for (i = 0; i < 100000; i++)
+    {
+        
+    }
 }
 
 int main()
