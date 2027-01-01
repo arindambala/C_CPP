@@ -7,5 +7,9 @@ int main()
     cout << "HelloWorld!" << endl;
     cout << "C++ Rocks!" << endl;
 
+    cout << endl << endl;
+
+    cout << "   /|" << endl;
+
     return 0;
 }
